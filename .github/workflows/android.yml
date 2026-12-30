@@ -8,10 +8,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: release-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -119,7 +115,7 @@ jobs:
           name: PocketCode v1.0.0
           make_latest: true
           body: |
-            PocketCode v1.0.0 - Claude Code CLI in a private Ubuntu Linux environment on Android (arm64-v8a, unrooted).
+            PocketCode v1.0.0 — Claude Code CLI in a private Ubuntu Linux environment on Android (arm64-v8a, unrooted).
 
             Download: https://github.com/${{ github.repository }}/releases/latest/download/PocketCode.apk
 
